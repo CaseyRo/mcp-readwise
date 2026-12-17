@@ -7,7 +7,7 @@ license = "MIT"
 requires-python = ">=3.11"
 authors = [{ name = "Casey Romkes" }]
 dependencies = [
-    "fastmcp>=4.0.10,<5.0.0",
+    "fastmcp>=4.2.10,<5.0.0",
     "httpx>=0.28.1",
     "pydantic>=2.12",
     "pydantic-settings>=2.13.0",
@@ -15,7 +15,6 @@ dependencies = [
     "pypandoc>=1.13",
     "aiosmtplib>=3.0",
     # Security floors (transitives of fastmcp; pinned to address CVEs)
-    "authlib>=1.7.0",             # GHSA: CSRF in token cache handling
     "python-multipart>=0.0.27",   # GHSA: DoS via unbounded multipart headers
 ]
 
